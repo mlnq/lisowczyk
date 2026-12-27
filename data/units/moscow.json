@@ -1,0 +1,552 @@
+{
+  "schema_version": "1.0.0",
+  "id": "moscow",
+  "units": [
+    {
+      "id": "streltsy",
+      "name": "Strzelec moskiewski",
+      "category": "ranged_infantry",
+      "role": "firearm_infantry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 125,
+        "melee_damage": 42,
+        "ranged_damage": 60,
+        "armor": 30,
+        "accuracy": 70,
+        "attack_rate": 22,
+        "movement_speed": 40,
+        "range": 68,
+        "morale": 78,
+        "discipline": 82,
+        "stamina": 68,
+        "vision": 55
+      },
+      "economy": {
+        "food": 48,
+        "wood": 8,
+        "iron": 12,
+        "gold": 20,
+        "recruitment_seconds": 34,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "streltsy_yard"
+      },
+      "equipment": [
+        "muszkiet",
+        "berdysz"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "berdysch_melee",
+        "volley_fire"
+      ],
+      "counters": [
+        "cavalry_charge",
+        "artillery"
+      ],
+      "behavior": {
+        "preferred_engagement": "firearm_infantry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Strzelec uzbrojony w broń palną i berdysz.",
+      "game": {
+        "arm": "gun",
+        "look": "strelec"
+      }
+    },
+    {
+      "id": "pomest_cavalry",
+      "name": "Jazda pomiestna",
+      "category": "light_cavalry",
+      "role": "cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 145,
+        "melee_damage": 54,
+        "ranged_damage": 12,
+        "armor": 32,
+        "accuracy": 58,
+        "attack_rate": 48,
+        "movement_speed": 78,
+        "range": 24,
+        "morale": 72,
+        "discipline": 68,
+        "stamina": 78,
+        "vision": 54
+      },
+      "economy": {
+        "food": 62,
+        "wood": 0,
+        "iron": 15,
+        "gold": 28,
+        "recruitment_seconds": 34,
+        "upkeep_per_minute": 4,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "szabla",
+        "włócznia",
+        "łuk lub pistolety"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "screening",
+        "pursuit"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike_wall"
+      ],
+      "behavior": {
+        "preferred_engagement": "cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Jazda służebna o zróżnicowanym wyposażeniu.",
+      "game": {
+        "arm": "sabre",
+        "look": "mail"
+      }
+    },
+    {
+      "id": "moscow_reiter",
+      "name": "Rajtar moskiewski",
+      "category": "medium_cavalry",
+      "role": "firearm_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 165,
+        "melee_damage": 52,
+        "ranged_damage": 48,
+        "armor": 42,
+        "accuracy": 66,
+        "attack_rate": 20,
+        "movement_speed": 72,
+        "range": 58,
+        "morale": 76,
+        "discipline": 78,
+        "stamina": 72,
+        "vision": 58
+      },
+      "economy": {
+        "food": 78,
+        "wood": 0,
+        "iron": 22,
+        "gold": 42,
+        "recruitment_seconds": 42,
+        "upkeep_per_minute": 5,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "pistolety",
+        "pałasz"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "caracole_optional",
+        "pistol_volley"
+      ],
+      "counters": [
+        "pike_wall",
+        "disciplined_muskets"
+      ],
+      "behavior": {
+        "preferred_engagement": "firearm_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Kawaleria z bronią palną.",
+      "game": {
+        "arm": "hgun",
+        "look": "rajtar"
+      }
+    },
+    {
+      "id": "don_cossack",
+      "name": "Kozak doński",
+      "category": "light_cavalry",
+      "role": "skirmisher",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 130,
+        "melee_damage": 50,
+        "ranged_damage": 28,
+        "armor": 24,
+        "accuracy": 62,
+        "attack_rate": 55,
+        "movement_speed": 96,
+        "range": 42,
+        "morale": 80,
+        "discipline": 72,
+        "stamina": 92,
+        "vision": 82
+      },
+      "economy": {
+        "food": 62,
+        "wood": 0,
+        "iron": 10,
+        "gold": 28,
+        "recruitment_seconds": 30,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "szabla",
+        "łuk lub pistolety",
+        "oszczep"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "raid",
+        "scout",
+        "mobile_skirmish"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike_wall"
+      ],
+      "behavior": {
+        "preferred_engagement": "skirmisher",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Kozacy służyli jako zwiadowcy, jazda i piechota; tu wariant konny.",
+      "game": {
+        "arm": "sabre",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "moscow_pikeman",
+      "name": "Pikinier najemny",
+      "category": "infantry",
+      "role": "anti_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 140,
+        "melee_damage": 48,
+        "ranged_damage": 0,
+        "armor": 42,
+        "accuracy": 44,
+        "attack_rate": 50,
+        "movement_speed": 40,
+        "range": 2,
+        "morale": 76,
+        "discipline": 80,
+        "stamina": 76,
+        "vision": 44
+      },
+      "economy": {
+        "food": 45,
+        "wood": 10,
+        "iron": 18,
+        "gold": 8,
+        "recruitment_seconds": 30,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "pika",
+        "miecz"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "pike_wall"
+      ],
+      "counters": [
+        "musket_volley",
+        "artillery"
+      ],
+      "behavior": {
+        "preferred_engagement": "anti_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Formacja dostępna zaciężnie.",
+      "game": {
+        "arm": "pike",
+        "look": "pike"
+      }
+    },
+    {
+      "id": "moscow_musketeer",
+      "name": "Muszkieter moskiewski",
+      "category": "ranged_infantry",
+      "role": "firearm",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 105,
+        "melee_damage": 24,
+        "ranged_damage": 56,
+        "armor": 18,
+        "accuracy": 66,
+        "attack_rate": 20,
+        "movement_speed": 42,
+        "range": 65,
+        "morale": 68,
+        "discipline": 72,
+        "stamina": 62,
+        "vision": 52
+      },
+      "economy": {
+        "food": 40,
+        "wood": 8,
+        "iron": 8,
+        "gold": 15,
+        "recruitment_seconds": 30,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "muszkiet",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "volley_fire"
+      ],
+      "counters": [
+        "melee_charge",
+        "cavalry_flank"
+      ],
+      "behavior": {
+        "preferred_engagement": "firearm",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Piechota strzelecka zaciężna.",
+      "game": {
+        "arm": "gun",
+        "look": "musket"
+      }
+    },
+    {
+      "id": "moscow_artillery",
+      "name": "Działo moskiewskie",
+      "category": "artillery",
+      "role": "field_artillery",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 100,
+        "melee_damage": 10,
+        "ranged_damage": 78,
+        "armor": 8,
+        "accuracy": 66,
+        "attack_rate": 10,
+        "movement_speed": 18,
+        "range": 185,
+        "morale": 58,
+        "discipline": 72,
+        "stamina": 42,
+        "vision": 70
+      },
+      "economy": {
+        "food": 36,
+        "wood": 25,
+        "iron": 45,
+        "gold": 32,
+        "recruitment_seconds": 68,
+        "upkeep_per_minute": 5,
+        "population": 3,
+        "required_building": "odlewnia"
+      },
+      "equipment": [
+        "działo",
+        "obsługa"
+      ],
+      "armor_class": "none",
+      "abilities": [
+        "area_damage",
+        "siege_damage"
+      ],
+      "counters": [
+        "cavalry_flank",
+        "melee_assault"
+      ],
+      "behavior": {
+        "preferred_engagement": "field_artillery",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Artyleria o znaczeniu polowym i oblężniczym.",
+      "game": {
+        "arm": "cannon",
+        "look": "cannon"
+      }
+    },
+    {
+      "id": "moscow_messenger",
+      "name": "Goniec konny",
+      "category": "support",
+      "role": "messenger",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 95,
+        "melee_damage": 25,
+        "ranged_damage": 0,
+        "armor": 12,
+        "accuracy": 35,
+        "attack_rate": 40,
+        "movement_speed": 100,
+        "range": 2,
+        "morale": 68,
+        "discipline": 72,
+        "stamina": 95,
+        "vision": 90
+      },
+      "economy": {
+        "food": 28,
+        "wood": 0,
+        "iron": 5,
+        "gold": 12,
+        "recruitment_seconds": 20,
+        "upkeep_per_minute": 2,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "fast_orders",
+        "scout"
+      ],
+      "counters": [
+        "any_combat_unit"
+      ],
+      "behavior": {
+        "preferred_engagement": "messenger",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Jednostka wsparcia dowodzenia, nie przeznaczona do walki.",
+      "game": {
+        "arm": "sabre",
+        "look": "liso"
+      }
+    },
+    {
+      "id": "voivode",
+      "name": "Wojewoda",
+      "category": "support",
+      "role": "army_commander",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 430,
+        "melee_damage": 96,
+        "ranged_damage": 0,
+        "armor": 46,
+        "accuracy": 70,
+        "attack_rate": 62,
+        "movement_speed": 88,
+        "range": 2,
+        "morale": 100,
+        "discipline": 100,
+        "stamina": 95,
+        "vision": 85
+      },
+      "economy": {
+        "food": 150,
+        "wood": 0,
+        "iron": 0,
+        "gold": 160,
+        "recruitment_seconds": 90,
+        "upkeep_per_minute": 0,
+        "population": 2,
+        "required_building": "ratusz"
+      },
+      "equipment": [
+        "szabla"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "morale_aura",
+        "formation_control"
+      ],
+      "counters": [],
+      "notes": "Dowódca wojska. Wraca po czasie, gdy polegnie.",
+      "game": {
+        "arm": "sabre",
+        "look": "hero",
+        "hero": 1
+      }
+    }
+  ]
+}

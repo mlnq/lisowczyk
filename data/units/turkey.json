@@ -1,0 +1,602 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ottoman",
+  "units": [
+    {
+      "id": "janissary",
+      "name": "Janczar",
+      "category": "ranged_infantry",
+      "role": "elite_firearm",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 145,
+        "melee_damage": 38,
+        "ranged_damage": 68,
+        "armor": 38,
+        "accuracy": 82,
+        "attack_rate": 26,
+        "movement_speed": 44,
+        "range": 76,
+        "morale": 92,
+        "discipline": 94,
+        "stamina": 76,
+        "vision": 62
+      },
+      "economy": {
+        "food": 57,
+        "wood": 9,
+        "iron": 16,
+        "gold": 31,
+        "recruitment_seconds": 36,
+        "upkeep_per_minute": 5,
+        "population": 1,
+        "required_building": "koszary janczarskie"
+      },
+      "equipment": [
+        "muszkiet",
+        "jatagan"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "elite_volley",
+        "steady_fire"
+      ],
+      "counters": [
+        "cavalry_charge",
+        "artillery"
+      ],
+      "behavior": {
+        "preferred_engagement": "elite_firearm",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Elitarna piechota strzelecka; wyposażenie zmieniało się w czasie.",
+      "game": {
+        "arm": "gun",
+        "look": "janissary"
+      }
+    },
+    {
+      "id": "azap",
+      "name": "Azap",
+      "category": "infantry",
+      "role": "light_infantry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 100,
+        "melee_damage": 42,
+        "ranged_damage": 38,
+        "armor": 15,
+        "accuracy": 55,
+        "attack_rate": 22,
+        "movement_speed": 48,
+        "range": 52,
+        "morale": 62,
+        "discipline": 58,
+        "stamina": 70,
+        "vision": 50
+      },
+      "economy": {
+        "food": 27,
+        "wood": 4,
+        "iron": 4,
+        "gold": 4,
+        "recruitment_seconds": 19,
+        "upkeep_per_minute": 2,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "łuk lub rusznica",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "cheap_recruitment",
+        "screening",
+        "fire_arrows"
+      ],
+      "counters": [
+        "heavy_infantry",
+        "cavalry_charge"
+      ],
+      "behavior": {
+        "preferred_engagement": "light_infantry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Lekka piechota; uzbrojenie zależne od okresu i oddziału.",
+      "game": {
+        "arm": "bow",
+        "look": "turk"
+      }
+    },
+    {
+      "id": "sipahi",
+      "name": "Sipahi prowincjonalny",
+      "category": "medium_cavalry",
+      "role": "cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 180,
+        "melee_damage": 65,
+        "ranged_damage": 8,
+        "armor": 48,
+        "accuracy": 62,
+        "attack_rate": 50,
+        "movement_speed": 82,
+        "range": 22,
+        "morale": 82,
+        "discipline": 78,
+        "stamina": 86,
+        "vision": 58
+      },
+      "economy": {
+        "food": 66,
+        "wood": 0,
+        "iron": 18,
+        "gold": 35,
+        "recruitment_seconds": 32,
+        "upkeep_per_minute": 5,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "kopia",
+        "szabla",
+        "łuk lub pistolety"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "charge",
+        "pursuit"
+      ],
+      "counters": [
+        "pike_wall",
+        "prepared_fire"
+      ],
+      "behavior": {
+        "preferred_engagement": "cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Jazda związana z systemem timarów; wyposażenie nie było jednolite.",
+      "game": {
+        "arm": "lance",
+        "look": "mail"
+      }
+    },
+    {
+      "id": "akinci",
+      "name": "Akıncı",
+      "category": "light_cavalry",
+      "role": "raider",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 115,
+        "melee_damage": 46,
+        "ranged_damage": 18,
+        "armor": 18,
+        "accuracy": 60,
+        "attack_rate": 58,
+        "movement_speed": 100,
+        "range": 34,
+        "morale": 76,
+        "discipline": 68,
+        "stamina": 96,
+        "vision": 85
+      },
+      "economy": {
+        "food": 44,
+        "wood": 0,
+        "iron": 7,
+        "gold": 18,
+        "recruitment_seconds": 22,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "łuk",
+        "szabla",
+        "oszczep"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "raid",
+        "scout",
+        "fast_withdrawal",
+        "fire_arrows"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike_wall"
+      ],
+      "behavior": {
+        "preferred_engagement": "raider",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Lekka jazda przednia i rajdowa.",
+      "game": {
+        "arm": "hbow",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "deliler",
+      "name": "Deli",
+      "category": "light_cavalry",
+      "role": "shock_raider",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 135,
+        "melee_damage": 62,
+        "ranged_damage": 0,
+        "armor": 28,
+        "accuracy": 48,
+        "attack_rate": 54,
+        "movement_speed": 94,
+        "range": 2,
+        "morale": 82,
+        "discipline": 66,
+        "stamina": 88,
+        "vision": 60
+      },
+      "economy": {
+        "food": 57,
+        "wood": 0,
+        "iron": 10,
+        "gold": 27,
+        "recruitment_seconds": 27,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "kopia",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "fear_charge",
+        "high_mobility"
+      ],
+      "counters": [
+        "pike_wall",
+        "disciplined_fire"
+      ],
+      "behavior": {
+        "preferred_engagement": "shock_raider",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Nazwa oznaczała nieregularnych wojowników o charakterystycznym wyglądzie.",
+      "game": {
+        "arm": "lance",
+        "look": "tatar_l"
+      }
+    },
+    {
+      "id": "ottoman_musketeer",
+      "name": "Strzelec osmański",
+      "category": "ranged_infantry",
+      "role": "firearm",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 110,
+        "melee_damage": 28,
+        "ranged_damage": 58,
+        "armor": 22,
+        "accuracy": 70,
+        "attack_rate": 22,
+        "movement_speed": 43,
+        "range": 68,
+        "morale": 72,
+        "discipline": 76,
+        "stamina": 66,
+        "vision": 56
+      },
+      "economy": {
+        "food": 36,
+        "wood": 7,
+        "iron": 8,
+        "gold": 13,
+        "recruitment_seconds": 26,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "rusznica lub muszkiet",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "volley_fire"
+      ],
+      "counters": [
+        "melee_charge",
+        "flanking_cavalry"
+      ],
+      "behavior": {
+        "preferred_engagement": "firearm",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Ogólna jednostka strzelecka do uzupełnienia janczarów.",
+      "game": {
+        "arm": "gun",
+        "look": "turk"
+      }
+    },
+    {
+      "id": "ottoman_cannon",
+      "name": "Armata osmańska",
+      "category": "artillery",
+      "role": "field_artillery",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 105,
+        "melee_damage": 12,
+        "ranged_damage": 82,
+        "armor": 10,
+        "accuracy": 68,
+        "attack_rate": 10,
+        "movement_speed": 18,
+        "range": 200,
+        "morale": 58,
+        "discipline": 72,
+        "stamina": 42,
+        "vision": 72
+      },
+      "economy": {
+        "food": 40,
+        "wood": 28,
+        "iron": 50,
+        "gold": 40,
+        "recruitment_seconds": 72,
+        "upkeep_per_minute": 6,
+        "population": 3,
+        "required_building": "odlewnia"
+      },
+      "equipment": [
+        "armata",
+        "obsługa"
+      ],
+      "armor_class": "none",
+      "abilities": [
+        "siege_damage",
+        "area_damage"
+      ],
+      "counters": [
+        "cavalry_flank",
+        "melee_assault"
+      ],
+      "behavior": {
+        "preferred_engagement": "field_artillery",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Artyleria polowa i oblężnicza; parametry zależą od kalibru.",
+      "game": {
+        "arm": "cannon",
+        "look": "cannon"
+      }
+    },
+    {
+      "id": "tatar_auxiliary",
+      "name": "Posiłkowa jazda tatarska",
+      "category": "light_cavalry",
+      "role": "skirmisher",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 125,
+        "melee_damage": 48,
+        "ranged_damage": 28,
+        "armor": 20,
+        "accuracy": 62,
+        "attack_rate": 56,
+        "movement_speed": 98,
+        "range": 42,
+        "morale": 78,
+        "discipline": 72,
+        "stamina": 94,
+        "vision": 82
+      },
+      "economy": {
+        "food": 50,
+        "wood": 0,
+        "iron": 8,
+        "gold": 24,
+        "recruitment_seconds": 26,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "łuk",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "mobile_skirmish",
+        "screening",
+        "fire_arrows"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike_wall"
+      ],
+      "behavior": {
+        "preferred_engagement": "skirmisher",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Oddział pomocniczy; nie zastępuje odrębnej frakcji Chanatu Krymskiego.",
+      "game": {
+        "arm": "hbow",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "mehter_drummer",
+      "name": "Dobosz mehter",
+      "category": "support",
+      "role": "drummer",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 85,
+        "melee_damage": 12,
+        "ranged_damage": 0,
+        "armor": 8,
+        "accuracy": 30,
+        "attack_rate": 36,
+        "movement_speed": 46,
+        "range": 2,
+        "morale": 86,
+        "discipline": 84,
+        "stamina": 72,
+        "vision": 50
+      },
+      "economy": {
+        "food": 20,
+        "wood": 5,
+        "iron": 0,
+        "gold": 15,
+        "recruitment_seconds": 20,
+        "upkeep_per_minute": 2,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "bęben"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "morale_aura"
+      ],
+      "counters": [],
+      "notes": "Rytm bębna podnosi morale oddziału.",
+      "game": {
+        "arm": "aura",
+        "look": "drummer"
+      }
+    },
+    {
+      "id": "ottoman_aga",
+      "name": "Aga",
+      "category": "support",
+      "role": "army_commander",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 430,
+        "melee_damage": 96,
+        "ranged_damage": 0,
+        "armor": 46,
+        "accuracy": 70,
+        "attack_rate": 62,
+        "movement_speed": 88,
+        "range": 2,
+        "morale": 100,
+        "discipline": 100,
+        "stamina": 95,
+        "vision": 85
+      },
+      "economy": {
+        "food": 150,
+        "wood": 0,
+        "iron": 0,
+        "gold": 160,
+        "recruitment_seconds": 90,
+        "upkeep_per_minute": 0,
+        "population": 2,
+        "required_building": "ratusz"
+      },
+      "equipment": [
+        "szabla"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "morale_aura",
+        "formation_control"
+      ],
+      "counters": [],
+      "notes": "Dowódca wojska. Wraca po czasie, gdy polegnie.",
+      "game": {
+        "arm": "sabre",
+        "look": "hero",
+        "hero": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,874 @@
+{
+  "schema_version": "1.0.0",
+  "id": "crimean_khanate",
+  "units": [
+    {
+      "id": "crimean_horse_archer",
+      "name": "Łucznik konny krymski",
+      "category": "light_cavalry",
+      "role": "mounted_archer",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 118,
+        "melee_damage": 38,
+        "ranged_damage": 42,
+        "armor": 18,
+        "accuracy": 68,
+        "attack_rate": 32,
+        "movement_speed": 100,
+        "range": 62,
+        "morale": 78,
+        "discipline": 72,
+        "stamina": 96,
+        "vision": 90
+      },
+      "economy": {
+        "food": 41,
+        "wood": 0,
+        "iron": 6,
+        "gold": 18,
+        "recruitment_seconds": 26,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "łuk refleksyjny",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "shoot_while_moving",
+        "feigned_retreat",
+        "skirmish",
+        "fire_arrows"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike_wall",
+        "fortified_muskets"
+      ],
+      "behavior": {
+        "preferred_engagement": "mounted_archer",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Podstawowa jednostka charakterystyczna Chanatu.",
+      "game": {
+        "arm": "hbow",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "crimean_sabre_cavalry",
+      "name": "Jeździec tatarski z szablą",
+      "category": "light_cavalry",
+      "role": "melee_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 135,
+        "melee_damage": 55,
+        "ranged_damage": 0,
+        "armor": 26,
+        "accuracy": 58,
+        "attack_rate": 58,
+        "movement_speed": 98,
+        "range": 2,
+        "morale": 80,
+        "discipline": 72,
+        "stamina": 94,
+        "vision": 82
+      },
+      "economy": {
+        "food": 42,
+        "wood": 0,
+        "iron": 7,
+        "gold": 18,
+        "recruitment_seconds": 26,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "szabla",
+        "włócznia"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "flanking",
+        "pursuit"
+      ],
+      "counters": [
+        "pike_wall",
+        "heavy_cavalry"
+      ],
+      "behavior": {
+        "preferred_engagement": "melee_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Lekka jazda do pościgu i ataków na skrzydła.",
+      "game": {
+        "arm": "sabre",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "crimean_lancer",
+      "name": "Jeździec z kopią",
+      "category": "medium_cavalry",
+      "role": "shock_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 165,
+        "melee_damage": 68,
+        "ranged_damage": 0,
+        "armor": 42,
+        "accuracy": 58,
+        "attack_rate": 48,
+        "movement_speed": 88,
+        "range": 2,
+        "morale": 82,
+        "discipline": 76,
+        "stamina": 86,
+        "vision": 68
+      },
+      "economy": {
+        "food": 55,
+        "wood": 0,
+        "iron": 14,
+        "gold": 29,
+        "recruitment_seconds": 32,
+        "upkeep_per_minute": 5,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "kopia",
+        "szabla"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "charge",
+        "flanking"
+      ],
+      "counters": [
+        "pike_wall",
+        "rough_terrain"
+      ],
+      "behavior": {
+        "preferred_engagement": "shock_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Kawaleria uderzeniowa; nie jest odpowiednikiem ciężkiej husarii.",
+      "game": {
+        "arm": "lance",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "crimean_murza",
+      "name": "Murza",
+      "category": "heavy_cavalry",
+      "role": "elite_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 190,
+        "melee_damage": 68,
+        "ranged_damage": 10,
+        "armor": 52,
+        "accuracy": 66,
+        "attack_rate": 48,
+        "movement_speed": 82,
+        "range": 20,
+        "morale": 90,
+        "discipline": 86,
+        "stamina": 86,
+        "vision": 72
+      },
+      "economy": {
+        "food": 84,
+        "wood": 0,
+        "iron": 25,
+        "gold": 57,
+        "recruitment_seconds": 41,
+        "upkeep_per_minute": 7,
+        "population": 2,
+        "required_building": "stajnia_elitarna"
+      },
+      "equipment": [
+        "szabla",
+        "kopia",
+        "łuk lub pistolety"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "commander_aura",
+        "elite_charge"
+      ],
+      "counters": [
+        "pike_wall",
+        "concentrated_fire"
+      ],
+      "behavior": {
+        "preferred_engagement": "elite_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Szlachcic tatarski; wyposażenie zależne od zamożności i okresu.",
+      "game": {
+        "arm": "sabre",
+        "look": "guard"
+      }
+    },
+    {
+      "id": "crimean_infantry",
+      "name": "Wojownik pieszy",
+      "category": "infantry",
+      "role": "light_infantry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 105,
+        "melee_damage": 48,
+        "ranged_damage": 0,
+        "armor": 22,
+        "accuracy": 48,
+        "attack_rate": 54,
+        "movement_speed": 46,
+        "range": 2,
+        "morale": 68,
+        "discipline": 62,
+        "stamina": 72,
+        "vision": 48
+      },
+      "economy": {
+        "food": 24,
+        "wood": 4,
+        "iron": 6,
+        "gold": 6,
+        "recruitment_seconds": 20,
+        "upkeep_per_minute": 2,
+        "population": 1,
+        "required_building": "obóz"
+      },
+      "equipment": [
+        "szabla",
+        "tarcza",
+        "włócznia"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "camp_defense"
+      ],
+      "counters": [
+        "heavy_infantry",
+        "cavalry_charge"
+      ],
+      "behavior": {
+        "preferred_engagement": "light_infantry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Ogólna jednostka piesza do obrony obozu; nie należy traktować jej jako jednolitej formacji historycznej.",
+      "game": {
+        "arm": "sword",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "crimean_matchlock",
+      "name": "Strzelec z rusznicą",
+      "category": "ranged_infantry",
+      "role": "firearm",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 102,
+        "melee_damage": 22,
+        "ranged_damage": 52,
+        "armor": 16,
+        "accuracy": 62,
+        "attack_rate": 18,
+        "movement_speed": 42,
+        "range": 62,
+        "morale": 64,
+        "discipline": 68,
+        "stamina": 60,
+        "vision": 52
+      },
+      "economy": {
+        "food": 28,
+        "wood": 6,
+        "iron": 6,
+        "gold": 11,
+        "recruitment_seconds": 27,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "obóz_zbrojny"
+      },
+      "equipment": [
+        "rusznica",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "volley_fire"
+      ],
+      "counters": [
+        "melee_charge",
+        "flanking_cavalry"
+      ],
+      "behavior": {
+        "preferred_engagement": "firearm",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Oddziały strzelców mogły występować, ale nie stanowiły głównego atutu Chanatu.",
+      "game": {
+        "arm": "gun",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "crimean_scout",
+      "name": "Zwiadowca stepowy",
+      "category": "light_cavalry",
+      "role": "scout",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 100,
+        "melee_damage": 32,
+        "ranged_damage": 12,
+        "armor": 14,
+        "accuracy": 54,
+        "attack_rate": 52,
+        "movement_speed": 100,
+        "range": 28,
+        "morale": 72,
+        "discipline": 68,
+        "stamina": 98,
+        "vision": 100
+      },
+      "economy": {
+        "food": 29,
+        "wood": 0,
+        "iron": 4,
+        "gold": 13,
+        "recruitment_seconds": 19,
+        "upkeep_per_minute": 2,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "łuk",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "extended_vision",
+        "scout",
+        "fast_orders"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike_wall"
+      ],
+      "behavior": {
+        "preferred_engagement": "scout",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Jednostka rozpoznawcza o ograniczonej sile bojowej.",
+      "game": {
+        "arm": "sabre",
+        "look": "tatar_l"
+      }
+    },
+    {
+      "id": "crimean_field_gun",
+      "name": "Lekka armata",
+      "category": "artillery",
+      "role": "light_artillery",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 82,
+        "melee_damage": 8,
+        "ranged_damage": 65,
+        "armor": 6,
+        "accuracy": 62,
+        "attack_rate": 9,
+        "movement_speed": 22,
+        "range": 155,
+        "morale": 48,
+        "discipline": 62,
+        "stamina": 40,
+        "vision": 66
+      },
+      "economy": {
+        "food": 30,
+        "wood": 20,
+        "iron": 35,
+        "gold": 28,
+        "recruitment_seconds": 62,
+        "upkeep_per_minute": 4,
+        "population": 3,
+        "required_building": "warsztat_obozowy"
+      },
+      "equipment": [
+        "lekka armata",
+        "obsługa"
+      ],
+      "armor_class": "none",
+      "abilities": [
+        "mobile_deployment"
+      ],
+      "counters": [
+        "cavalry_flank",
+        "melee_assault"
+      ],
+      "behavior": {
+        "preferred_engagement": "light_artillery",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Ograniczona artyleria; jej dostępność i skala powinny być mniejsze niż u mocarstw osiadłych.",
+      "game": {
+        "arm": "cannon",
+        "look": "cannon"
+      }
+    },
+    {
+      "id": "tatar_spearman",
+      "name": "Jeździec z oszczepem",
+      "category": "light_cavalry",
+      "role": "skirmisher",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 122,
+        "melee_damage": 44,
+        "ranged_damage": 46,
+        "armor": 20,
+        "accuracy": 64,
+        "attack_rate": 30,
+        "movement_speed": 94,
+        "range": 34,
+        "morale": 76,
+        "discipline": 70,
+        "stamina": 92,
+        "vision": 78
+      },
+      "economy": {
+        "food": 42,
+        "wood": 6,
+        "iron": 6,
+        "gold": 15,
+        "recruitment_seconds": 24,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "oszczepy",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "skirmish"
+      ],
+      "counters": [],
+      "notes": "Rzuca oszczepami z niewielkiej odległości.",
+      "game": {
+        "arm": "jav",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "khan_guard",
+      "name": "Straż chana",
+      "category": "heavy_cavalry",
+      "role": "elite_guard",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 212,
+        "melee_damage": 74,
+        "ranged_damage": 0,
+        "armor": 58,
+        "accuracy": 68,
+        "attack_rate": 50,
+        "movement_speed": 80,
+        "range": 2,
+        "morale": 96,
+        "discipline": 90,
+        "stamina": 86,
+        "vision": 64
+      },
+      "economy": {
+        "food": 92,
+        "wood": 0,
+        "iron": 30,
+        "gold": 69,
+        "recruitment_seconds": 44,
+        "upkeep_per_minute": 8,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "szabla",
+        "kopia"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "elite_charge"
+      ],
+      "counters": [],
+      "notes": "Najlepsza jazda chanatu.",
+      "game": {
+        "arm": "sabre",
+        "look": "guard"
+      }
+    },
+    {
+      "id": "tatar_archer",
+      "name": "Łucznik tatarski",
+      "category": "ranged_infantry",
+      "role": "archer",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 96,
+        "melee_damage": 24,
+        "ranged_damage": 38,
+        "armor": 14,
+        "accuracy": 64,
+        "attack_rate": 32,
+        "movement_speed": 46,
+        "range": 60,
+        "morale": 66,
+        "discipline": 62,
+        "stamina": 70,
+        "vision": 56
+      },
+      "economy": {
+        "food": 25,
+        "wood": 8,
+        "iron": 2,
+        "gold": 6,
+        "recruitment_seconds": 20,
+        "upkeep_per_minute": 2,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "łuk",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "skirmish",
+        "fire_arrows"
+      ],
+      "counters": [],
+      "notes": "Tani i szybkostrzelny.",
+      "game": {
+        "arm": "bow",
+        "look": "tatar"
+      }
+    },
+    {
+      "id": "tatar_mercenary",
+      "name": "Piechota najemna",
+      "category": "ranged_infantry",
+      "role": "defense",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 110,
+        "melee_damage": 30,
+        "ranged_damage": 58,
+        "armor": 22,
+        "accuracy": 70,
+        "attack_rate": 23,
+        "movement_speed": 43,
+        "range": 68,
+        "morale": 70,
+        "discipline": 76,
+        "stamina": 66,
+        "vision": 54
+      },
+      "economy": {
+        "food": 32,
+        "wood": 6,
+        "iron": 7,
+        "gold": 18,
+        "recruitment_seconds": 27,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "muszkiet",
+        "szabla"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "volley_fire"
+      ],
+      "counters": [],
+      "notes": "Najemni muszkieterzy do obrony obozu.",
+      "game": {
+        "arm": "gun",
+        "look": "musket"
+      }
+    },
+    {
+      "id": "tatar_sapper",
+      "name": "Saperzy obozowi",
+      "category": "support",
+      "role": "engineer",
+      "historical_basis": "gameplay_unit",
+      "stats": {
+        "health": 95,
+        "melee_damage": 20,
+        "ranged_damage": 0,
+        "armor": 16,
+        "accuracy": 35,
+        "attack_rate": 35,
+        "movement_speed": 43,
+        "range": 2,
+        "morale": 68,
+        "discipline": 70,
+        "stamina": 65,
+        "vision": 48
+      },
+      "economy": {
+        "food": 24,
+        "wood": 10,
+        "iron": 8,
+        "gold": 7,
+        "recruitment_seconds": 27,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "warsztat_inżynieryjny"
+      },
+      "equipment": [
+        "narzędzia"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "build_fieldworks"
+      ],
+      "counters": [],
+      "notes": "Budują i naprawiają dwa razy szybciej.",
+      "game": {
+        "arm": "eng",
+        "look": "peasant"
+      }
+    },
+    {
+      "id": "tatar_khan",
+      "name": "Chan",
+      "category": "support",
+      "role": "army_commander",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 430,
+        "melee_damage": 96,
+        "ranged_damage": 0,
+        "armor": 46,
+        "accuracy": 70,
+        "attack_rate": 62,
+        "movement_speed": 88,
+        "range": 2,
+        "morale": 100,
+        "discipline": 100,
+        "stamina": 95,
+        "vision": 85
+      },
+      "economy": {
+        "food": 150,
+        "wood": 0,
+        "iron": 0,
+        "gold": 160,
+        "recruitment_seconds": 90,
+        "upkeep_per_minute": 0,
+        "population": 2,
+        "required_building": "ratusz"
+      },
+      "equipment": [
+        "szabla"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "morale_aura",
+        "formation_control"
+      ],
+      "counters": [],
+      "notes": "Dowódca wojska. Wraca po czasie, gdy polegnie.",
+      "game": {
+        "arm": "sabre",
+        "look": "hero",
+        "hero": 1
+      }
+    },
+    {
+      "id": "tatar_kalga",
+      "name": "Kałga",
+      "category": "support",
+      "role": "army_commander",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 430,
+        "melee_damage": 96,
+        "ranged_damage": 0,
+        "armor": 46,
+        "accuracy": 70,
+        "attack_rate": 62,
+        "movement_speed": 88,
+        "range": 2,
+        "morale": 100,
+        "discipline": 100,
+        "stamina": 95,
+        "vision": 85
+      },
+      "economy": {
+        "food": 132,
+        "wood": 0,
+        "iron": 0,
+        "gold": 141,
+        "recruitment_seconds": 76,
+        "upkeep_per_minute": 0,
+        "population": 2,
+        "required_building": "ratusz"
+      },
+      "equipment": [
+        "szabla"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "morale_aura",
+        "formation_control"
+      ],
+      "counters": [],
+      "notes": "Dowódca wojska. Wraca po czasie, gdy polegnie.",
+      "game": {
+        "arm": "sabre",
+        "look": "guard",
+        "hero": 0,
+        "lead": 1
+      }
+    },
+    {
+      "id": "tatar_standard_bearer",
+      "name": "Chorąży tatarski",
+      "category": "support",
+      "role": "standard_bearer",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 135,
+        "melee_damage": 40,
+        "ranged_damage": 0,
+        "armor": 24,
+        "accuracy": 55,
+        "attack_rate": 46,
+        "movement_speed": 92,
+        "range": 2,
+        "morale": 92,
+        "discipline": 82,
+        "stamina": 90,
+        "vision": 66
+      },
+      "economy": {
+        "food": 49,
+        "wood": 0,
+        "iron": 6,
+        "gold": 31,
+        "recruitment_seconds": 34,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "szabla",
+        "sztandar"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "morale_aura"
+      ],
+      "counters": [],
+      "notes": "Sztandar podnosi morale żołnierzy w pobliżu.",
+      "game": {
+        "arm": "banner",
+        "look": "tatar"
+      }
+    }
+  ]
+}

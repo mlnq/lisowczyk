@@ -1,0 +1,80 @@
+{
+  "id": "crimean_khanate",
+  "name": "Chanat Krymski",
+  "short_name": "Chanat Krymski",
+  "genitive": "Chanatu",
+  "type": "faction",
+  "period": "c.1600-1700",
+  "description": "Frakcja kawaleryjska oparta na mobilności, łucznikach konnych i nękaniu przeciwnika.",
+  "advantage": "Najszybsza i najtańsza armia. Łucznicy konni strzelają w ruchu i odskakują, a płonące strzały palą osady. Unikaj zwartych szyków z muszkietami.",
+  "color": "#246B45",
+  "bright": "#6fd08a",
+  "flag": {
+    "field": "#2f8a58",
+    "charge": "#f0c541",
+    "path": "M6 5h12v3h-4.300v13h-3.400V8H6z"
+  },
+  "available": true,
+  "temple": "mosque",
+  "architecture": "crimean",
+  "buildings": {
+    "hall": "Pałac chana",
+    "house": "Jurta",
+    "mill": "Wiatrak",
+    "store": "Targ",
+    "barracks": "Obóz wojenny",
+    "stable": "Zagroda koni",
+    "foundry": "Ludwisarnia obozowa",
+    "academy": "Medresa",
+    "tower": "Wieża Sokola"
+  },
+  "army_file": "crimean_khanate.json",
+  "strengths": [
+    "szybkość i zwiad",
+    "ostrzał konny",
+    "rajdy i manewrowanie"
+  ],
+  "weaknesses": [
+    "słaba ciężka piechota",
+    "ograniczona artyleria",
+    "wrażliwość na zwarte szyki ogniowe"
+  ],
+  "special_mechanics": [
+    "shoot_while_moving",
+    "steppe_mobility",
+    "feigned_retreat",
+    "raid_economy"
+  ],
+  "units": {
+    "light_cavalry": [
+      "crimean_horse_archer",
+      "crimean_sabre_cavalry",
+      "crimean_scout",
+      "tatar_spearman"
+    ],
+    "medium_cavalry": [
+      "crimean_lancer"
+    ],
+    "heavy_cavalry": [
+      "crimean_murza",
+      "khan_guard"
+    ],
+    "infantry": [
+      "crimean_infantry"
+    ],
+    "ranged_infantry": [
+      "crimean_matchlock",
+      "tatar_archer",
+      "tatar_mercenary"
+    ],
+    "artillery": [
+      "crimean_field_gun"
+    ],
+    "support": [
+      "tatar_sapper",
+      "tatar_khan",
+      "tatar_kalga",
+      "tatar_standard_bearer"
+    ]
+  }
+}

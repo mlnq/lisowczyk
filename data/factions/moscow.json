@@ -1,0 +1,57 @@
+{
+  "id": "moscow",
+  "name": "Moskwa",
+  "short_name": "Moskwa",
+  "genitive": "Moskwy",
+  "type": "faction",
+  "period": "c.1600-1700",
+  "description": "Armia oparta na strzelcach, jeździe służebnej, Kozakach i artylerii.",
+  "advantage": "Strzelcy z berdyszami radzą sobie z daleka i w zwarciu, a Kozacy dońscy szybko rozpoznają teren. Piechota idzie wolniej.",
+  "color": "#573060",
+  "bright": "#d08cff",
+  "flag": {
+    "field": "#6d3a7c",
+    "charge": "#e9d9a8",
+    "path": "M10.4 3h3.2v4h3.6v2.8h-3.6v3.4l4.4 2v3l-4.4-2V21h-3.2v-6.2L6 12.8v-3l4.400 2V9.8H6.8V7h3.6z"
+  },
+  "available": true,
+  "temple": "orthodox",
+  "army_file": "moscow.json",
+  "strengths": [
+    "liczna piechota strzelecka",
+    "artyleria",
+    "dostęp do lekkiej jazdy"
+  ],
+  "weaknesses": [
+    "nierówna dyscyplina części oddziałów",
+    "wolniejsza piechota"
+  ],
+  "special_mechanics": [
+    "streltsy_berdysch_melee",
+    "cossack_scouting",
+    "artillery_support"
+  ],
+  "units": {
+    "ranged_infantry": [
+      "streltsy",
+      "moscow_musketeer"
+    ],
+    "light_cavalry": [
+      "pomest_cavalry",
+      "don_cossack"
+    ],
+    "medium_cavalry": [
+      "moscow_reiter"
+    ],
+    "infantry": [
+      "moscow_pikeman"
+    ],
+    "artillery": [
+      "moscow_artillery"
+    ],
+    "support": [
+      "moscow_messenger",
+      "voivode"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sweden",
+  "name": "Szwecja",
+  "short_name": "Szwecja",
+  "genitive": "Szwecji",
+  "type": "faction",
+  "period": "c.1600-1700",
+  "description": "Zdyscyplinowana piechota liniowa, agresywne natarcie i sprawna artyleria.",
+  "advantage": "Najlepsza salwa i dyscyplina. Muszkieterzy trafiają częściej, pikinierzy długo stoją w szyku, a działa są lekkie i szybkie.",
+  "color": "#2b4a68",
+  "bright": "#6db4ff",
+  "flag": {
+    "field": "#2c5f96",
+    "charge": "#f0c541",
+    "path": "M8 2h3.6v7.6H22v3.6H11.6V25H8V13.2H2V9.6h6z"
+  },
+  "available": true,
+  "temple": "protestant",
+  "army_file": "sweden.json",
+  "strengths": [
+    "salwa piechoty",
+    "dyscyplina",
+    "koordynacja piechoty z artylerią"
+  ],
+  "weaknesses": [
+    "koszt wyszkolenia",
+    "mniejsza liczba wyspecjalizowanych typów kawalerii"
+  ],
+  "special_mechanics": [
+    "disciplined_volley_bonus",
+    "faster_formation_recovery",
+    "artillery_drill"
+  ],
+  "units": {
+    "ranged_infantry": [
+      "swedish_musketeer"
+    ],
+    "infantry": [
+      "swedish_pikeman"
+    ],
+    "medium_cavalry": [
+      "hakkapeliitta"
+    ],
+    "heavy_cavalry": [
+      "swedish_cuirassier"
+    ],
+    "mounted_infantry": [
+      "swedish_dragoon"
+    ],
+    "artillery": [
+      "swedish_artillery"
+    ],
+    "light_cavalry": [
+      "swedish_scout"
+    ],
+    "support": [
+      "swedish_officer",
+      "swedish_colonel"
+    ]
+  }
+}

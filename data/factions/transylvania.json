@@ -1,0 +1,57 @@
+{
+  "id": "transylvania",
+  "name": "Siedmiogród",
+  "short_name": "Siedmiogród",
+  "genitive": "Siedmiogrodu",
+  "type": "faction",
+  "period": "c.1600-1700",
+  "description": "Armia regionalna łącząca hajduków, jazdę węgierską i oddziały zaciężne.",
+  "advantage": "Uniwersalna i ruchliwa. Hajducy strzelają i biją wręcz, huzarzy szybko oskrzydlają. Słabsza artyleria.",
+  "color": "#216268",
+  "bright": "#5fe0e0",
+  "flag": {
+    "field": "#24757c",
+    "charge": "#f0c541",
+    "path": "M12 5l1.7 4.3 4.3-1.7-1.7 4.3L20.6 14l-4.3 1.7 1.7 4.3-4.3-1.7L12 22.6l-1.7-4.3L6 20l1.7-4.3L3.400 14l4.300-2.100L6 7.600l4.300 1.700z"
+  },
+  "available": true,
+  "temple": "protestant",
+  "army_file": "transylvania.json",
+  "strengths": [
+    "mobilna jazda",
+    "agresywna piechota",
+    "elastyczne oddziały mieszane"
+  ],
+  "weaknesses": [
+    "mniejsza ciężka artyleria",
+    "zróżnicowany poziom wyszkolenia"
+  ],
+  "special_mechanics": [
+    "mixed_hajduk_infantry",
+    "hungarian_light_cavalry",
+    "regional_mercenaries"
+  ],
+  "units": {
+    "infantry": [
+      "transylvanian_hajduk",
+      "transylvanian_pikeman"
+    ],
+    "light_cavalry": [
+      "hungarian_hussar",
+      "szekler_cavalry"
+    ],
+    "ranged_infantry": [
+      "transylvanian_musketeer"
+    ],
+    "medium_cavalry": [
+      "transylvanian_reiter"
+    ],
+    "artillery": [
+      "transylvanian_cannon"
+    ],
+    "support": [
+      "transylvanian_officer",
+      "transylvanian_captain"
+    ]
+  }
+}

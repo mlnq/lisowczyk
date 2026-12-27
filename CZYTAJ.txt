@@ -1,0 +1,11 @@
+LISOWCZYK, wersja na własną stronę
+
+Tu znajomi grają bez konta: tworzysz pokój, kopiujesz link i wysyłasz.
+
+1. Rozpakuj paczkę.
+2. Wrzuć cały folder na dowolny hosting plików po HTTPS, np. Netlify, Cloudflare Pages, GitHub Pages albo itch.io.
+3. Otwórz adres strony, wybierz "Gra ze znajomymi", podaj imię, utwórz pokój i skopiuj link.
+
+Otwarcie index.html prosto z dysku nie zadziała, gra musi stać na serwerze.
+Gracze odnajdują się przez publiczny serwer PeerJS, a potem łączą się bezpośrednio. Przeglądarki graczy widzą wtedy nawzajem swoje adresy IP.
+W niektórych sieciach firmowych i komórkowych połączenie bezpośrednie może być zablokowane.

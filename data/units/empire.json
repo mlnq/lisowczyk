@@ -1,0 +1,555 @@
+{
+  "schema_version": "1.0.0",
+  "id": "empire",
+  "units": [
+    {
+      "id": "imperial_musketeer",
+      "name": "Muszkieter cesarski",
+      "category": "ranged_infantry",
+      "role": "volley_fire",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 115,
+        "melee_damage": 26,
+        "ranged_damage": 62,
+        "armor": 24,
+        "accuracy": 76,
+        "attack_rate": 25,
+        "movement_speed": 44,
+        "range": 72,
+        "morale": 82,
+        "discipline": 88,
+        "stamina": 70,
+        "vision": 58
+      },
+      "economy": {
+        "food": 48,
+        "wood": 8,
+        "iron": 12,
+        "gold": 22,
+        "recruitment_seconds": 34,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "muszkiet",
+        "rapier"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "volley_fire",
+        "fire_by_rank"
+      ],
+      "counters": [
+        "cavalry_charge",
+        "artillery"
+      ],
+      "behavior": {
+        "preferred_engagement": "volley_fire",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Piechota strzelecka armii cesarskiej.",
+      "game": {
+        "arm": "gun",
+        "look": "musket"
+      }
+    },
+    {
+      "id": "imperial_pikeman",
+      "name": "Pikinier cesarski",
+      "category": "infantry",
+      "role": "anti_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 155,
+        "melee_damage": 50,
+        "ranged_damage": 0,
+        "armor": 55,
+        "accuracy": 48,
+        "attack_rate": 54,
+        "movement_speed": 40,
+        "range": 2,
+        "morale": 86,
+        "discipline": 92,
+        "stamina": 80,
+        "vision": 48
+      },
+      "economy": {
+        "food": 52,
+        "wood": 12,
+        "iron": 24,
+        "gold": 10,
+        "recruitment_seconds": 34,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "pika",
+        "rapier"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "pike_wall",
+        "disciplined_formation"
+      ],
+      "counters": [
+        "musket_volley",
+        "artillery"
+      ],
+      "behavior": {
+        "preferred_engagement": "anti_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Rdzeń szyku pikinierów i muszkieterów.",
+      "game": {
+        "arm": "pike",
+        "look": "pike"
+      }
+    },
+    {
+      "id": "imperial_cuirassier",
+      "name": "Kirasjer cesarski",
+      "category": "heavy_cavalry",
+      "role": "shock_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 225,
+        "melee_damage": 76,
+        "ranged_damage": 0,
+        "armor": 76,
+        "accuracy": 64,
+        "attack_rate": 42,
+        "movement_speed": 66,
+        "range": 2,
+        "morale": 88,
+        "discipline": 90,
+        "stamina": 78,
+        "vision": 50
+      },
+      "economy": {
+        "food": 115,
+        "wood": 0,
+        "iron": 48,
+        "gold": 82,
+        "recruitment_seconds": 54,
+        "upkeep_per_minute": 9,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "pałasz",
+        "pistolety",
+        "kirys"
+      ],
+      "armor_class": "heavy",
+      "abilities": [
+        "armored_charge",
+        "pistol_volley"
+      ],
+      "counters": [
+        "pike_wall",
+        "rough_terrain"
+      ],
+      "behavior": {
+        "preferred_engagement": "shock_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Ciężka jazda z kirysem.",
+      "game": {
+        "arm": "sabre",
+        "look": "rajtar"
+      }
+    },
+    {
+      "id": "imperial_reiter",
+      "name": "Rajtar cesarski",
+      "category": "medium_cavalry",
+      "role": "firearm_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 170,
+        "melee_damage": 54,
+        "ranged_damage": 50,
+        "armor": 48,
+        "accuracy": 68,
+        "attack_rate": 22,
+        "movement_speed": 72,
+        "range": 60,
+        "morale": 80,
+        "discipline": 84,
+        "stamina": 74,
+        "vision": 58
+      },
+      "economy": {
+        "food": 82,
+        "wood": 0,
+        "iron": 25,
+        "gold": 48,
+        "recruitment_seconds": 44,
+        "upkeep_per_minute": 6,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "pistolety",
+        "pałasz"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "pistol_volley",
+        "caracole_optional"
+      ],
+      "counters": [
+        "pike_wall",
+        "disciplined_fire"
+      ],
+      "behavior": {
+        "preferred_engagement": "firearm_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Jazda z bronią palną.",
+      "game": {
+        "arm": "hgun",
+        "look": "rajtar"
+      }
+    },
+    {
+      "id": "imperial_dragoon",
+      "name": "Dragon cesarski",
+      "category": "mounted_infantry",
+      "role": "mounted_firearm",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 140,
+        "melee_damage": 36,
+        "ranged_damage": 56,
+        "armor": 30,
+        "accuracy": 72,
+        "attack_rate": 23,
+        "movement_speed": 76,
+        "range": 62,
+        "morale": 78,
+        "discipline": 84,
+        "stamina": 78,
+        "vision": 60
+      },
+      "economy": {
+        "food": 72,
+        "wood": 0,
+        "iron": 16,
+        "gold": 32,
+        "recruitment_seconds": 40,
+        "upkeep_per_minute": 5,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "karabinek",
+        "pałasz"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "dismount",
+        "mobile_fire"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike_wall"
+      ],
+      "behavior": {
+        "preferred_engagement": "mounted_firearm",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Piechota konna.",
+      "game": {
+        "arm": "hgun",
+        "look": "rajtar_l"
+      }
+    },
+    {
+      "id": "imperial_grenadier",
+      "name": "Grenadier cesarski",
+      "category": "ranged_infantry",
+      "role": "shock_infantry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 125,
+        "melee_damage": 42,
+        "ranged_damage": 45,
+        "armor": 30,
+        "accuracy": 66,
+        "attack_rate": 18,
+        "movement_speed": 42,
+        "range": 48,
+        "morale": 82,
+        "discipline": 86,
+        "stamina": 68,
+        "vision": 52
+      },
+      "economy": {
+        "food": 58,
+        "wood": 10,
+        "iron": 18,
+        "gold": 28,
+        "recruitment_seconds": 40,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "granaty",
+        "muszkiet",
+        "rapier"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "grenade_throw",
+        "fortification_assault"
+      ],
+      "counters": [
+        "cavalry_charge",
+        "open_field_skirmish"
+      ],
+      "behavior": {
+        "preferred_engagement": "shock_infantry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Wariant późniejszego XVII wieku; dostępność zależy od daty kampanii.",
+      "game": {
+        "arm": "gren",
+        "look": "gunner"
+      }
+    },
+    {
+      "id": "imperial_cannon",
+      "name": "Działo cesarskie",
+      "category": "artillery",
+      "role": "field_artillery",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 100,
+        "melee_damage": 10,
+        "ranged_damage": 82,
+        "armor": 10,
+        "accuracy": 74,
+        "attack_rate": 11,
+        "movement_speed": 18,
+        "range": 195,
+        "morale": 62,
+        "discipline": 82,
+        "stamina": 44,
+        "vision": 74
+      },
+      "economy": {
+        "food": 38,
+        "wood": 28,
+        "iron": 48,
+        "gold": 38,
+        "recruitment_seconds": 68,
+        "upkeep_per_minute": 6,
+        "population": 3,
+        "required_building": "odlewnia"
+      },
+      "equipment": [
+        "działo",
+        "obsługa"
+      ],
+      "armor_class": "none",
+      "abilities": [
+        "area_damage",
+        "siege_damage"
+      ],
+      "counters": [
+        "cavalry_flank",
+        "melee_assault"
+      ],
+      "behavior": {
+        "preferred_engagement": "field_artillery",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Artyleria polowa i oblężnicza.",
+      "game": {
+        "arm": "cannon",
+        "look": "cannon"
+      }
+    },
+    {
+      "id": "imperial_sapper",
+      "name": "Saper cesarski",
+      "category": "support",
+      "role": "engineer",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 100,
+        "melee_damage": 22,
+        "ranged_damage": 0,
+        "armor": 20,
+        "accuracy": 35,
+        "attack_rate": 35,
+        "movement_speed": 42,
+        "range": 2,
+        "morale": 72,
+        "discipline": 82,
+        "stamina": 65,
+        "vision": 48
+      },
+      "economy": {
+        "food": 35,
+        "wood": 18,
+        "iron": 18,
+        "gold": 12,
+        "recruitment_seconds": 35,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "warsztat_inżynieryjny"
+      },
+      "equipment": [
+        "narzędzia",
+        "muszkiet"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "build_fieldworks",
+        "demolition"
+      ],
+      "counters": [
+        "cavalry",
+        "firearm_infantry"
+      ],
+      "behavior": {
+        "preferred_engagement": "engineer",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Specjalista od umocnień i prac oblężniczych.",
+      "game": {
+        "arm": "eng",
+        "look": "peasant"
+      }
+    },
+    {
+      "id": "imperial_colonel",
+      "name": "Pułkownik",
+      "category": "support",
+      "role": "army_commander",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 430,
+        "melee_damage": 96,
+        "ranged_damage": 0,
+        "armor": 46,
+        "accuracy": 70,
+        "attack_rate": 62,
+        "movement_speed": 88,
+        "range": 2,
+        "morale": 100,
+        "discipline": 100,
+        "stamina": 95,
+        "vision": 85
+      },
+      "economy": {
+        "food": 150,
+        "wood": 0,
+        "iron": 0,
+        "gold": 160,
+        "recruitment_seconds": 90,
+        "upkeep_per_minute": 0,
+        "population": 2,
+        "required_building": "ratusz"
+      },
+      "equipment": [
+        "szabla"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "morale_aura",
+        "formation_control"
+      ],
+      "counters": [],
+      "notes": "Dowódca wojska. Wraca po czasie, gdy polegnie.",
+      "game": {
+        "arm": "sabre",
+        "look": "hero",
+        "hero": 1
+      }
+    }
+  ]
+}

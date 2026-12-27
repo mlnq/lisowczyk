@@ -1,0 +1,65 @@
+{
+  "id": "poland_lithuania",
+  "name": "Rzeczpospolita Obojga Narodów",
+  "short_name": "Rzeczpospolita",
+  "genitive": "Rzeczypospolitej",
+  "type": "faction",
+  "period": "c.1600-1700",
+  "description": "Wszechstronna armia z bardzo silną kawalerią, dobrą jazdą średnią i zróżnicowaną piechotą.",
+  "advantage": "Najgroźniejsza szarża w grze. Husaria łamie szyk z rozpędu, pancerni i lisowczycy oskrzydlają. Uważaj na mur pik i trudny teren.",
+  "color": "#7a2024",
+  "bright": "#ff6a5c",
+  "flag": {
+    "field": "#b3262e",
+    "charge": "#f1ece0",
+    "path": "M3 3h18v9.5H3z"
+  },
+  "available": true,
+  "temple": "catholic",
+  "army_file": "poland.json",
+  "strengths": [
+    "szarża ciężkiej kawalerii",
+    "mobilność jazdy",
+    "silne oddziały skrzydłowe"
+  ],
+  "weaknesses": [
+    "kosztowna elitarna kawaleria",
+    "wrażliwość szarży na piki i teren",
+    "nierówna jakość pospolitego ruszenia"
+  ],
+  "special_mechanics": [
+    "charge_bonus_after_organized_approach",
+    "pancerni_are_cheaper_than_hussars",
+    "pospolite_mobilization_optional"
+  ],
+  "units": {
+    "heavy_cavalry": [
+      "winged_hussar"
+    ],
+    "medium_cavalry": [
+      "pancerni"
+    ],
+    "light_cavalry": [
+      "lisowczyk",
+      "szlachta_konna"
+    ],
+    "infantry": [
+      "polish_hajduk",
+      "polish_pikeman"
+    ],
+    "ranged_infantry": [
+      "polish_musketeer"
+    ],
+    "mounted_infantry": [
+      "polish_dragoon"
+    ],
+    "artillery": [
+      "polish_field_gun"
+    ],
+    "support": [
+      "polish_officer",
+      "polish_drummer",
+      "rotmistrz"
+    ]
+  }
+}

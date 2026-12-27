@@ -1,0 +1,52 @@
+// Płoty, palisady, mury i bramy: linie segmentów, łączenie z sąsiadami, rysowanie.
+import * as THREE from 'three';
+import { S } from './sim.js';
+import { BUILD } from './data.js';
+import * as W from './world.js';
+import { MB, masonry } from './models.js';
+import { MAT, pbrObject } from './tex.js';
+import { torchGeo } from './night.js';
+import { prng, blob } from './proc.js';
+export const isWall = t => !!BUILD[t].wall; const WO = [0x8a6238, 0x775230, 0x7d5b3b], ST = 0x9b958a;
+function log(b, x, h, r, R) { const c = WO[R() * 3 | 0], q = (R() - .5) * .06; b.tube([[x, -1.4, q, r], [x, h - .4, q, r * .95], [x, h - .32, q, r * .8]], c, { j: .1, m: MAT.bark }, 7); b.tube([[x, h - .36, q, r * .86], [x, h, q, .02]], 0xc9a06a, { m: MAT.wood }, 7); }
+const caps = (b, x0, x1, y, d, n) => { const R = prng(n); let x = x0; while (x < x1) { const w = .4 + R() * .3; b.add(blob(1, n * 7 + (x * 30 | 0), { d: 0, amp: .15, sx: w * .6, sy: .13, sz: d * .55 }), x + w / 2, y, 0, [0xa39c8d, 0x8b867b][R() * 2 | 0], { m: MAT.rock }); x += w; } };
+function stakes(b, x0, x1, n, seed) { const R = prng(seed); for (let i = 0; i < n; i++) for (const s of [-1, 1]) { const x = x0 + (x1 - x0) * i / (n - 1) + s * .06, a = .95 + R() * .12, q = (R() - .5) * .12, A = [x + q, .72 + Math.cos(a) * 1.25, s * Math.sin(a) * 1.25], B = [x - q, .72 - Math.cos(a) * 1.2, -s * Math.sin(a) * 1.2], m = k => [B[0] + (A[0] - B[0]) * k, B[1] + (A[1] - B[1]) * k, B[2] + (A[2] - B[2]) * k]; b.tube([[...m(0), .055], [...m(.82), .055]], WO[i % 3], { m: MAT.bark }, 6); b.tube([[...m(.82), .055], [...m(1.02), .006]], 0xc9a06a, { m: MAT.wood }, 6); } }
+function basket(b, x, seed) { const R = prng(seed), r = .6; b.tube([[x, -.6, 0, r * .9], [x, .3, 0, r], [x, 1.2, 0, r * .97]], 0x9a7b45, { m: MAT.thatch, j: .1 }, 12); for (let i = 0; i < 6; i++) { const y = .1 + i * .2, P = []; for (let k = 0; k <= 12; k++) { const a = k / 12 * 6.283, w = k % 2 ? .03 : -.01; P.push([x + Math.cos(a) * (r + w), y + (k % 2 ? .03 : -.03), Math.sin(a) * (r + w), .035]); } b.tube(P, i % 2 ? 0x7f6236 : 0xa08048, { m: MAT.wood }, 4); } for (let k = 0; k < 9; k++) { const a = k / 9 * 6.283 + .2; b.tube([[x + Math.cos(a) * r, -.4, Math.sin(a) * r, .04], [x + Math.cos(a) * r, 1.32 + R() * .14, Math.sin(a) * r, .025]], WO[k % 3], { m: MAT.bark }, 5); } b.add(blob(r * .95, seed, { d: 1, amp: .25, f: 2, sy: .42 }), x, 1.15, 0, 0x6f5233, { m: MAT.dirt, j: .12 }); }
+function post(b, t) { const R = prng(5); if (t === 'palisade') { log(b, 0, 2.95, .2, R); } if (t === 'wall') { masonry(b, 1.62, 4.1, 1.62, 0, .66, 0, .56, 3); caps(b, -.7, .7, 2.72, 1.5, 4); }
+  if (t === 'spikes') { b.tube([[-.75, .72, 0, .1], [.75, .72, 0, .1]], WO[0], { m: MAT.bark }, 7); stakes(b, -.6, .6, 4, 2); }
+  if (t === 'gabion') basket(b, 0, 1);
+  if (t === 'fence') b.tube([[0, -.8, 0, .085], [0, 1.2, 0, .07], [0, 1.28, 0, .02]], WO[0], { m: MAT.bark }, 6); }
+function span(b, t, s = 1) { // odcinek od środka do środka sąsiada, wzdłuż +x
+  const R = prng(9 + s); if (t === 'palisade') { for (let i = 1; i < 6; i++) log(b, i / 3, 2.45 + R() * .4, .165, R); for (const y of [.75, 1.75]) b.tube([[0, y, -.2, .07], [2, y, -.2, .07]], WO[1], { m: MAT.wood }, 5); }
+  if (t === 'wall') { masonry(b, 2, 4, 1.4, 1, .6, 0, .5, 7, 'z'); caps(b, .1, 1.9, 2.64, 1.35, 5); for (const x of [.5, 1.5]) for (const z of [-.6, .6]) b.add(blob(1, 31 + x * 8 + z * 5, { d: 1, amp: .1, f: 2, sx: .36, sy: .42, sz: .17 }), x, 3.0, z, x < 1 ? 0xa39c8d : 0x8b867b, { m: MAT.rock }); }
+  if (t === 'spikes') { b.tube([[0, .72, 0, .1], [2, .72, 0, .1]], WO[0], { m: MAT.bark }, 7); stakes(b, .75, 1.6, 3, 6); }
+  if (t === 'gabion') basket(b, 1, 2);
+  if (t === 'fence') { for (const y of [.4, .85]) b.tube([[0, y, .06, .045], [1, y + .03, .07, .04], [2, y, .06, .045]], WO[1], { m: MAT.wood }, 5); for (let i = 1; i < 6; i++) b.box(.13, 1.05 + R() * .12, .04, i / 3, .5, .12, WO[i % 3], { rz: (R() - .5) * .1 }); }
+}
+export function wallGeo(t) { if (t === 'torch') return torchGeo().done(); const b = new MB(); if (t === 'ladder') { const at = k => [0, -.7 + k * 4.35, -.55 + k * 1.62]; for (const s of [-1, 1]) { const a = at(0), c = at(1); b.tube([[s * .34, a[1], a[2], .062], [s * .29, c[1], c[2], .05]], WO[0], { m: MAT.bark }, 6); } for (let i = 1; i < 12; i++) { const p = at(i / 12); b.tube([[-.4, p[1], p[2], .034], [.4, p[1], p[2], .034]], WO[1 + i % 2], { m: MAT.wood }, 5); } return b.done(); } if (t === 'road') { b.box(4.4, .12, 2.2, 0, 0, 0, 0xa38c62, { m: MAT.rock }); const R = prng(5); for (let i = 0; i < 46; i++) b.add(blob(1, i, { d: 0, amp: .15, sx: .2 + R() * .12, sy: .1, sz: .18 + R() * .1 }), (R() - .5) * 4.2, .07, (R() - .5) * 2, [0xa39c8d, 0x8b867b, 0xb5ab95][i % 3], { m: MAT.rock }); return b.done(); } if (t === 'gate') { frame(b); door(b, 1); door(b, -1); } else { post(b, t); span(b, t); const c = new MB(); span(c, t); for (const l of c.L) { l.g.translate(-2, 0, 0); b.L.push(l); } } return b.done(); }
+function frame(b) { for (const s of [-1, 1]) { for (const z of [-.9, .9]) b.tube([[s * 1.72, -3, z, .24], [s * 1.72, 3.7, z, .21], [s * 1.72, 4.05, z, .03]], WO[0], { m: MAT.bark }, 8); b.box(.3, 3.2, 1.8, s * 1.75, 1.5, 0, WO[1]); } b.box(4, .3, .3, 0, 3.35, .9, WO[1]); b.box(4, .3, .3, 0, 3.35, -.9, WO[1]); b.roof(4.5, .9, 2.9, 0, 3.6, 0, 0x6b5444); b.box(.9, .8, .06, 0, 3.0, 1.1, 0xffffff, { team: 1 }); }
+function door(b, s, o = 0) { const x = s * 1.6 - o; for (let i = 0; i < 4; i++) b.box(.38, 2.85, .1, x - s * (.2 + i * .39), 1.5, 0, WO[i % 3]); for (const y of [.7, 2.3]) b.box(1.5, .14, .06, x - s * .78, y, .07, 0x55585c); }
+const doorGeo = s => { const b = new MB(); door(b, s, s * 1.6); return b.done(); };
+let inst = {}, tick = 0, prev, dg; const TY = ['fence', 'palisade', 'wall', 'spikes', 'gabion'], MAXW = 900;
+export function initWalls(scene) {
+  for (const t of TY) inst[t] = [post, span].map(f => { const b = new MB(); f(b, t); const m = new THREE.InstancedMesh(b.done(), W.patch(new THREE.MeshStandardMaterial({ vertexColors: true, envMapIntensity: .6 }), null, pbrObject), MAXW * 2); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; m.count = 0; scene.add(m); return m; });
+  dg = [doorGeo(-1), doorGeo(1)]; prev = new THREE.InstancedMesh(new THREE.BoxGeometry(1.9, 2.5, 1.9), new THREE.MeshBasicMaterial({ transparent: true, opacity: .5, depthWrite: false }), 130); prev.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(390), 3); prev.frustumCulled = false; prev.visible = false; scene.add(prev);
+}
+export function doors(m, mat) { m.doors = [-1, 1].map((s, i) => { const d = new THREE.Mesh(dg[i], mat); d.position.x = s * 1.6; d.castShadow = true; m.add(d); return d; }); m.open = 0; }
+export function swing(m, b, dt) { let o = 0; for (const u of S.units) if (!u.dead && u.team === b.team && !u.in && Math.abs(u.x - b.x) < 5 && Math.abs(u.z - b.z) < 5) { o = 1; break; } m.open += (o - m.open) * Math.min(1, dt * 5); m.doors[0].rotation.y = -m.open * 1.5; m.doors[1].rotation.y = m.open * 1.5; }
+const idAt = (x, z) => W.raw(x, z);
+export const gateRot = b => { const own = (x, z) => { const i = idAt(x, z); return i && i !== 65535 && i !== b.id ? 1 : 0; }; const h = own(b.x - 3, b.z - 1) + own(b.x - 3, b.z + 1) + own(b.x + 3, b.z - 1) + own(b.x + 3, b.z + 1), v = own(b.x - 1, b.z - 3) + own(b.x + 1, b.z - 3) + own(b.x - 1, b.z + 3) + own(b.x + 1, b.z + 3); return v > h ? Math.PI / 2 : 0; };
+const m4 = new THREE.Matrix4();
+export function drawWalls() {
+  if (tick++ % 8) return; const by = new Map(), n = {}; for (const t of TY) n[t] = [0, 0]; for (const b of S.builds) if (!b.dead) by.set(b.id, b);
+  // punkty linii wygładzone między sąsiadami: schodki po skosie stają się prostym murem
+  const DD = [[2, 0], [0, 2], [-2, 0], [0, -2]], near = b => DD.map(([a, c]) => by.get(idAt(b.x + a, b.z + c))).filter(e => e && e.team === b.team && (inst[e.type] || BUILD[e.type].gate || e.type === 'tower')); const pos = new Map(); for (const b of by.values()) if (inst[b.type]) { const N = near(b), w = N.filter(e => inst[e.type]); let x = b.x, z = b.z; if (w.length === 2 && N.length === 2 && w[0].x !== w[1].x && w[0].z !== w[1].z) { x = x * .5 + (w[0].x + w[1].x) * .25; z = z * .5 + (w[0].z + w[1].z) * .25; } pos.set(b.id, [x, W.height(x, z), z]); }
+  const put = (t, k, a, dx, dy, dz, sy) => { const i = n[t][k]++; if (i >= MAXW * 2) return; const l = Math.hypot(dx, dz) || 1; m4.set(dx, 0, -dz / l, a[0], dy, sy, 0, a[1], dz, 0, dx / l, a[2], 0, 0, 0, 1); inst[t][k].setMatrixAt(i, m4); };
+  for (const b of by.values()) { if (!inst[b.type]) continue; const seen = b.team === 0 || S.demo || S.over || (b.known = b.known || W.isVis(b.x, b.z)); if (!seen) continue; const p = pos.get(b.id), sy = .15 + .85 * b.prog, N = near(b); let ax = [1, 0]; if (N.length) { const e = N[0], q = pos.get(e.id) || [e.x, 0, e.z], l = Math.hypot(q[0] - p[0], q[2] - p[2]) || 1; ax = [(q[0] - p[0]) / l, (q[2] - p[2]) / l]; } put(b.type, 0, p, ax[0], 0, ax[1], sy); b.px = p[0]; b.pz = p[2]; b.top = p[1] + 2.72;
+    for (const [dx, dz] of DD) { const e = by.get(idAt(b.x + dx, b.z + dz)); if (!e || e.team !== b.team) continue; const q = pos.get(e.id); if (q) { if (dx + dz < 0) continue; put(b.type, 1, p, (q[0] - p[0]) / 2, (q[1] - p[1]) / 2, (q[2] - p[2]) / 2, sy); } else if (BUILD[e.type].gate || e.type === 'tower') put(b.type, 1, p, dx / 4, 0, dz / 4, sy); } }
+  for (const t of TY) [0, 1].forEach(k => { const m = inst[t][k]; m.count = Math.min(n[t][k], MAXW * 2); m.visible = m.count > 0; m.instanceMatrix.needsUpdate = true; });
+}
+// linia komórek połączonych bokami, żeby nie było szczelin po skosie
+export function line(x0, z0, x1, z1) { const c = v => Math.floor(v / 2); let x = c(x0), z = c(z0); const X = c(x1), Z = c(z1), dx = Math.abs(X - x), dz = Math.abs(Z - z), sx = Math.sign(X - x), sz = Math.sign(Z - z), L = [[x * 2 + 1, z * 2 + 1]]; let i = 0, j = 0; while ((i < dx || j < dz) && L.length < 120) { if ((i + .5) * dz < (j + .5) * dx) { x += sx; i++; } else { z += sz; j++; } L.push([x * 2 + 1, z * 2 + 1]); } return L; }
+export function preview(L, ok) { prev.visible = !!L; if (!L) return; const c = new THREE.Color(); prev.count = Math.min(130, L.length); L.forEach(([x, z], i) => { if (i < 130) { prev.setMatrixAt(i, m4.makeTranslation(x, W.height(x, z) + 1.1, z)); prev.setColorAt(i, c.setHex(ok[i] ? 0xa6e85c : 0xff5a45)); } }); prev.instanceMatrix.needsUpdate = prev.instanceColor.needsUpdate = true; }
+export const frameGeo = () => { const b = new MB(); frame(b); return b.done(); };

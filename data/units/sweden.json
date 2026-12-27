@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sweden",
+  "units": [
+    {
+      "id": "swedish_musketeer",
+      "name": "Muszkieter szwedzki",
+      "category": "ranged_infantry",
+      "role": "volley_fire",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 115,
+        "melee_damage": 28,
+        "ranged_damage": 64,
+        "armor": 22,
+        "accuracy": 78,
+        "attack_rate": 28,
+        "movement_speed": 46,
+        "range": 72,
+        "morale": 86,
+        "discipline": 92,
+        "stamina": 72,
+        "vision": 60
+      },
+      "economy": {
+        "food": 48,
+        "wood": 8,
+        "iron": 10,
+        "gold": 22,
+        "recruitment_seconds": 34,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "muszkiet",
+        "rapier"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "disciplined_volley",
+        "fire_by_rank"
+      ],
+      "counters": [
+        "cavalry_charge",
+        "artillery"
+      ],
+      "behavior": {
+        "preferred_engagement": "volley_fire",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Piechota strzelecka oparta na dyscyplinie i salwach.",
+      "game": {
+        "arm": "gun",
+        "look": "musket"
+      }
+    },
+    {
+      "id": "swedish_pikeman",
+      "name": "Pikinier szwedzki",
+      "category": "infantry",
+      "role": "anti_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 150,
+        "melee_damage": 52,
+        "ranged_damage": 0,
+        "armor": 52,
+        "accuracy": 48,
+        "attack_rate": 55,
+        "movement_speed": 42,
+        "range": 2,
+        "morale": 88,
+        "discipline": 94,
+        "stamina": 82,
+        "vision": 48
+      },
+      "economy": {
+        "food": 50,
+        "wood": 12,
+        "iron": 22,
+        "gold": 10,
+        "recruitment_seconds": 32,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "pika",
+        "miecz"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "pike_wall",
+        "disciplined_formation"
+      ],
+      "counters": [
+        "musket_volley",
+        "artillery"
+      ],
+      "behavior": {
+        "preferred_engagement": "anti_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "column"
+        ]
+      },
+      "notes": "Osłania muszkieterów przed kawalerią.",
+      "game": {
+        "arm": "pike",
+        "look": "pike"
+      }
+    },
+    {
+      "id": "hakkapeliitta",
+      "name": "Hakkapeliitta fiński",
+      "category": "medium_cavalry",
+      "role": "shock_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 175,
+        "melee_damage": 68,
+        "ranged_damage": 0,
+        "armor": 48,
+        "accuracy": 62,
+        "attack_rate": 52,
+        "movement_speed": 84,
+        "range": 2,
+        "morale": 86,
+        "discipline": 82,
+        "stamina": 88,
+        "vision": 60
+      },
+      "economy": {
+        "food": 85,
+        "wood": 0,
+        "iron": 25,
+        "gold": 48,
+        "recruitment_seconds": 42,
+        "upkeep_per_minute": 6,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "szabla",
+        "pistolet",
+        "kopia"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "charge",
+        "pursuit"
+      ],
+      "counters": [
+        "pike_wall",
+        "rough_terrain"
+      ],
+      "behavior": {
+        "preferred_engagement": "shock_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Fińska jazda służąca w armii szwedzkiej.",
+      "game": {
+        "arm": "sabre",
+        "look": "rajtar_l"
+      }
+    },
+    {
+      "id": "swedish_cuirassier",
+      "name": "Kirasjer szwedzki",
+      "category": "heavy_cavalry",
+      "role": "shock_cavalry",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 220,
+        "melee_damage": 74,
+        "ranged_damage": 0,
+        "armor": 70,
+        "accuracy": 62,
+        "attack_rate": 44,
+        "movement_speed": 68,
+        "range": 2,
+        "morale": 88,
+        "discipline": 86,
+        "stamina": 80,
+        "vision": 50
+      },
+      "economy": {
+        "food": 110,
+        "wood": 0,
+        "iron": 45,
+        "gold": 75,
+        "recruitment_seconds": 52,
+        "upkeep_per_minute": 8,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "pałasz",
+        "pistolety"
+      ],
+      "armor_class": "heavy",
+      "abilities": [
+        "armored_charge",
+        "pistol_volley"
+      ],
+      "counters": [
+        "pike_wall",
+        "terrain_penalty"
+      ],
+      "behavior": {
+        "preferred_engagement": "shock_cavalry",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Ciężka jazda; nie jest tak szybka jak lekka kawaleria.",
+      "game": {
+        "arm": "sabre",
+        "look": "rajtar"
+      }
+    },
+    {
+      "id": "swedish_dragoon",
+      "name": "Dragon szwedzki",
+      "category": "mounted_infantry",
+      "role": "mounted_firearm",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 140,
+        "melee_damage": 36,
+        "ranged_damage": 55,
+        "armor": 28,
+        "accuracy": 72,
+        "attack_rate": 24,
+        "movement_speed": 78,
+        "range": 62,
+        "morale": 78,
+        "discipline": 84,
+        "stamina": 80,
+        "vision": 62
+      },
+      "economy": {
+        "food": 72,
+        "wood": 0,
+        "iron": 15,
+        "gold": 30,
+        "recruitment_seconds": 40,
+        "upkeep_per_minute": 5,
+        "population": 2,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "karabinek",
+        "pałasz"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "dismount",
+        "mobile_fire"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike_wall"
+      ],
+      "behavior": {
+        "preferred_engagement": "mounted_firearm",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Mobilna piechota konna.",
+      "game": {
+        "arm": "hgun",
+        "look": "rajtar_l"
+      }
+    },
+    {
+      "id": "swedish_artillery",
+      "name": "Działo polowe szwedzkie",
+      "category": "artillery",
+      "role": "field_artillery",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 90,
+        "melee_damage": 10,
+        "ranged_damage": 75,
+        "armor": 8,
+        "accuracy": 76,
+        "attack_rate": 14,
+        "movement_speed": 24,
+        "range": 190,
+        "morale": 62,
+        "discipline": 82,
+        "stamina": 48,
+        "vision": 78
+      },
+      "economy": {
+        "food": 35,
+        "wood": 25,
+        "iron": 42,
+        "gold": 35,
+        "recruitment_seconds": 60,
+        "upkeep_per_minute": 5,
+        "population": 3,
+        "required_building": "odlewnia"
+      },
+      "equipment": [
+        "działo",
+        "obsługa"
+      ],
+      "armor_class": "none",
+      "abilities": [
+        "fast_deployment",
+        "area_damage"
+      ],
+      "counters": [
+        "cavalry_flank",
+        "melee_assault"
+      ],
+      "behavior": {
+        "preferred_engagement": "field_artillery",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Artyleria polowa o dobrej mobilności jak na swoją klasę.",
+      "game": {
+        "arm": "cannon",
+        "look": "cannon"
+      }
+    },
+    {
+      "id": "swedish_scout",
+      "name": "Zwiadowca konny",
+      "category": "light_cavalry",
+      "role": "scout",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 120,
+        "melee_damage": 42,
+        "ranged_damage": 10,
+        "armor": 20,
+        "accuracy": 58,
+        "attack_rate": 58,
+        "movement_speed": 96,
+        "range": 24,
+        "morale": 72,
+        "discipline": 74,
+        "stamina": 95,
+        "vision": 88
+      },
+      "economy": {
+        "food": 58,
+        "wood": 0,
+        "iron": 8,
+        "gold": 25,
+        "recruitment_seconds": 28,
+        "upkeep_per_minute": 3,
+        "population": 1,
+        "required_building": "stajnia"
+      },
+      "equipment": [
+        "szabla",
+        "pistolet"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "scout",
+        "screening"
+      ],
+      "counters": [
+        "heavy_cavalry",
+        "pike"
+      ],
+      "behavior": {
+        "preferred_engagement": "scout",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Rozpoznanie i osłona skrzydeł.",
+      "game": {
+        "arm": "sabre",
+        "look": "rajtar_l"
+      }
+    },
+    {
+      "id": "swedish_officer",
+      "name": "Oficer liniowy",
+      "category": "support",
+      "role": "commander",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 105,
+        "melee_damage": 24,
+        "ranged_damage": 0,
+        "armor": 24,
+        "accuracy": 40,
+        "attack_rate": 40,
+        "movement_speed": 45,
+        "range": 2,
+        "morale": 92,
+        "discipline": 96,
+        "stamina": 70,
+        "vision": 65
+      },
+      "economy": {
+        "food": 30,
+        "wood": 0,
+        "iron": 5,
+        "gold": 45,
+        "recruitment_seconds": 45,
+        "upkeep_per_minute": 4,
+        "population": 1,
+        "required_building": "koszary"
+      },
+      "equipment": [
+        "rapier",
+        "pistolet",
+        "lornetka"
+      ],
+      "armor_class": "light",
+      "abilities": [
+        "morale_aura",
+        "formation_control"
+      ],
+      "counters": [
+        "sniper_fire",
+        "cavalry_charge"
+      ],
+      "behavior": {
+        "preferred_engagement": "commander",
+        "retreat_morale_threshold": 25,
+        "target_priorities": [
+          "unit_counter_role",
+          "nearest_threat",
+          "high_value_target"
+        ],
+        "formation_compatibility": [
+          "line",
+          "wedge",
+          "column"
+        ]
+      },
+      "notes": "Wzmacnia dyscyplinę i szybkość wykonywania rozkazów.",
+      "game": {
+        "arm": "aura",
+        "look": "officer"
+      }
+    },
+    {
+      "id": "swedish_colonel",
+      "name": "Pułkownik",
+      "category": "support",
+      "role": "army_commander",
+      "historical_basis": "documented_type_or_historical_role",
+      "stats": {
+        "health": 430,
+        "melee_damage": 96,
+        "ranged_damage": 0,
+        "armor": 46,
+        "accuracy": 70,
+        "attack_rate": 62,
+        "movement_speed": 88,
+        "range": 2,
+        "morale": 100,
+        "discipline": 100,
+        "stamina": 95,
+        "vision": 85
+      },
+      "economy": {
+        "food": 150,
+        "wood": 0,
+        "iron": 0,
+        "gold": 160,
+        "recruitment_seconds": 90,
+        "upkeep_per_minute": 0,
+        "population": 2,
+        "required_building": "ratusz"
+      },
+      "equipment": [
+        "szabla"
+      ],
+      "armor_class": "medium",
+      "abilities": [
+        "morale_aura",
+        "formation_control"
+      ],
+      "counters": [],
+      "notes": "Dowódca wojska. Wraca po czasie, gdy polegnie.",
+      "game": {
+        "arm": "sabre",
+        "look": "hero",
+        "hero": 1
+      }
+    }
+  ]
+}

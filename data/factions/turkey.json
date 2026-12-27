@@ -1,0 +1,70 @@
+{
+  "id": "ottoman",
+  "name": "Turcja",
+  "short_name": "Turcja",
+  "genitive": "Turcji",
+  "type": "faction",
+  "period": "c.1600-1700",
+  "description": "Armia wieloetniczna z janczarami, sipahami, lekką jazdą i silną artylerią.",
+  "advantage": "Tania i liczna armia. Celni janczarzy, łucznicy z płonącymi strzałami i armaty o największym zasięgu. Lekka piechota słabo znosi szarżę.",
+  "color": "#a04a1c",
+  "bright": "#ff9a5a",
+  "flag": {
+    "field": "#c4562a",
+    "charge": "#f1ece0",
+    "path": "M15.5 6.2a6.6 6.6 0 1 0 0 11.6 7.6 7.6 0 1 1 0-11.6z"
+  },
+  "available": true,
+  "temple": "mosque",
+  "architecture": "ottoman",
+  "buildings": {
+    "hall": "Konak paszy",
+    "house": "Dom osmański",
+    "mill": "Wiatrak",
+    "store": "Han kupiecki",
+    "barracks": "Koszary janczarów",
+    "stable": "Stajnia sipahów",
+    "foundry": "Tophane",
+    "academy": "Medresa",
+    "tower": "Wieża strażnicza"
+  },
+  "army_file": "turkey.json",
+  "strengths": [
+    "janczarzy",
+    "różnorodność wojsk",
+    "artyleria i lekka kawaleria"
+  ],
+  "weaknesses": [
+    "zależność od jakości oddziałów",
+    "koszt utrzymania elit"
+  ],
+  "special_mechanics": [
+    "janissary_elite_fire",
+    "timar_cavalry_recruitment",
+    "mixed_army_roster"
+  ],
+  "units": {
+    "ranged_infantry": [
+      "janissary",
+      "ottoman_musketeer"
+    ],
+    "infantry": [
+      "azap"
+    ],
+    "medium_cavalry": [
+      "sipahi"
+    ],
+    "light_cavalry": [
+      "akinci",
+      "deliler",
+      "tatar_auxiliary"
+    ],
+    "artillery": [
+      "ottoman_cannon"
+    ],
+    "support": [
+      "mehter_drummer",
+      "ottoman_aga"
+    ]
+  }
+}

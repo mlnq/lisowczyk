@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "design_basis": {
+    "stat_scale": {
+      "min": 0,
+      "max": 100,
+      "meaning": "100 oznacza poziom wyjątkowy, nie gwarantuje zwycięstwa."
+    },
+    "period": "c.1600-1700",
+    "combat_model": "realistic",
+    "economy_model": "detailed",
+    "formations_enabled": true,
+    "balance_policy": "Każda jednostka ma przewagi, kontrę i koszt alternatywny. Wartości są bazą do testów, nie symulacją historycznych parametrów."
+  },
+  "global_resources": [
+    "food",
+    "wood",
+    "stone",
+    "iron",
+    "gold",
+    "gunpowder"
+  ],
+  "global_unit_rules": {
+    "damage_formula": "final_damage = max(min_damage, base_damage * weapon_modifier * formation_modifier * morale_modifier * terrain_modifier - effective_armor)",
+    "minimum_damage": 1,
+    "armor_rule": "Pancerz redukuje obrażenia; broń palna i artyleria otrzymują osobne modyfikatory penetracji.",
+    "morale": {
+      "bands": [
+        {
+          "min": 80,
+          "max": 100,
+          "effect": "pełna skuteczność"
+        },
+        {
+          "min": 60,
+          "max": 79,
+          "effect": "niewielki spadek dyscypliny"
+        },
+        {
+          "min": 40,
+          "max": 59,
+          "effect": "spadek celności i szyku"
+        },
+        {
+          "min": 25,
+          "max": 39,
+          "effect": "ryzyko odwrotu"
+        },
+        {
+          "min": 0,
+          "max": 24,
+          "effect": "ucieczka lub rozproszenie"
+        }
+      ],
+      "modifiers": [
+        "straty",
+        "atak z flanki",
+        "śmierć dowódcy",
+        "brak żołdu",
+        "głód",
+        "przewaga liczebna",
+        "bliskość sojuszników"
+      ]
+    },
+    "experience_levels": [
+      {
+        "level": 0,
+        "name": "Rekrut",
+        "bonus": 0
+      },
+      {
+        "level": 1,
+        "name": "Wyszkolony",
+        "bonus": 3
+      },
+      {
+        "level": 2,
+        "name": "Doświadczony",
+        "bonus": 6
+      },
+      {
+        "level": 3,
+        "name": "Weteran",
+        "bonus": 10
+      }
+    ],
+    "stamina": {
+      "drain": [
+        "bieg",
+        "szarża",
+        "walka",
+        "marsz w trudnym terenie"
+      ],
+      "recovery": [
+        "odpoczynek",
+        "postój w przyjaznym obozie"
+      ]
+    },
+    "ammunition": {
+      "firearms": "amunicja i proch zużywane na strzał",
+      "bows": "strzały zużywane na strzał",
+      "resupply": "uzupełnienie w magazynie, obozie lub przy wozie zaopatrzeniowym"
+    },
+    "reload": {
+      "musket_seconds": 9,
+      "matchlock_seconds": 12,
+      "pistol_seconds": 6,
+      "bow_seconds": 2.5,
+      "note": "Czasy są wartościami bazowymi do balansu; modyfikują je doświadczenie, morale i ulepszenia."
+    }
+  },
+  "formations": [
+    {
+      "id": "line",
+      "name": "Linia",
+      "effect": "premia do ostrzału i szerokiego frontu; słabsza odporność na przełamanie"
+    },
+    {
+      "id": "column",
+      "name": "Kolumna",
+      "effect": "szybszy marsz i łatwiejsze przemieszczanie; ograniczony ostrzał"
+    },
+    {
+      "id": "square",
+      "name": "Czworobok",
+      "effect": "silna obrona przeciw kawalerii; niska mobilność i podatność na artylerię"
+    },
+    {
+      "id": "pike_wall",
+      "name": "Mur pik",
+      "effect": "premia przeciw szarży; słaba skuteczność przeciw ostrzałowi i artylerii"
+    },
+    {
+      "id": "wedge",
+      "name": "Klin",
+      "effect": "premia do przełamania przy szarży; podatność na przygotowany ogień"
+    },
+    {
+      "id": "skirmish",
+      "name": "Tyraliera",
+      "effect": "większy rozrzut i rozpoznanie; mniejsza odporność w zwarciu"
+    },
+    {
+      "id": "caracole",
+      "name": "Karakoł",
+      "effect": "kawaleria z bronią palną wykonuje cykliczne podejście i ostrzał; mniejsza skuteczność niż bezpośrednia szarża"
+    }
+  ],
+  "economy_rules": {
+    "recruitment": "Jednostka wymaga budynku, populacji, zasobów i czasu szkolenia.",
+    "upkeep": "Żołd i żywność pobierane cyklicznie; zaległości obniżają morale.",
+    "supply": "Oddziały poza zasięgiem magazynu lub taboru stopniowo tracą gotowość i morale.",
+    "population": "Jednostki bojowe zajmują limit populacji; obsługi artylerii i dowódcy również zajmują miejsca.",
+    "technology": [
+      "odlewnictwo",
+      "rusznikarstwo",
+      "musztra",
+      "hodowla koni",
+      "fortyfikacje",
+      "logistyka"
+    ]
+  }
+}
